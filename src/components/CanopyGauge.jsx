@@ -9,7 +9,7 @@ export default function CanopyGauge({ pct }) {
 
   const crowns = Array.from({ length: CROWNS }, (_, i) => {
     const angle = (i / CROWNS) * Math.PI * 2 - Math.PI / 2;
-    const wobble = 1 + 0.12 * Math.sin(i * 2.4); // organic, deterministic size variation
+    const wobble = 1 + 0.12 * Math.sin(i * 2.4); 
     const r = 6.5 * wobble;
     const cx = center + ringRadius * Math.cos(angle);
     const cy = center + ringRadius * Math.sin(angle);
